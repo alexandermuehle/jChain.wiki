@@ -8,5 +8,4 @@ acc_balance
 
 ## Network methods
 net_peers
-
-net_peerCount
+* {"jsonrpc":"2.0", "method":"net_peers","id":1}
