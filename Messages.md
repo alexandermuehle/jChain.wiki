@@ -10,7 +10,7 @@ peerlist
 
 # State Machine
 transaction
-* [0x04]
+* [MSG_Type: 0x04] [State_Model: 0x01] [ [from] [to] [value] [signature] ]
 
 push_state
 * [0x05]
