@@ -9,3 +9,7 @@ acc_balance
 ## Network methods
 net_peers
 * {"jsonrpc":"2.0", "method":"net_peers","id":1}
+
+
+# curl example
+curl -L -X POST --data '{"jsonrpc":"2.0", "method":"net_peers","id":1}' -H "Content-Type: application/json" localhost:7498
